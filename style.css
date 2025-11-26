@@ -1,0 +1,43 @@
+body {
+   
+    background-color: rgb(51,60,77);
+    font-family: Arial, Helvetica, sans-serif;
+    color: dark;
+}
+
+.container {
+    display: grid;
+    place-items: center;
+    background-color: azure;
+    height: 50vh;
+    box-shadow: darkcyan;
+    border-radius: 8px;
+    
+
+}
+
+button {
+    margin: 10px 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    color: dark;
+    background-color: antiquewhite;
+    border: solid ;
+    cursor: pointer;
+    border-radius: 10px;
+    padding: 5px 8px;
+    
+
+}
+
+button:hover {
+    margin: 15px 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    color: dark;
+    background-color: aquamarine;
+    border: solid ;
+    cursor: pointer;
+
+}
+
